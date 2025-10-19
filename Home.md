@@ -24,6 +24,8 @@ For the front-end support of the app, the user interface should be organized. Te
 
 
 ## Design (wireframe)
-See the wireframe diagram file.
 
-https://github.com/noahc233/Flashcard-Mobile-App/blob/0b52c4d5cd27a0f2abe05325cb52eae41181ecf8/App_Wirframe.png 
+<img width="327" height="460" alt="App_Wirframe" src="https://github.com/user-attachments/assets/d763c815-e129-43ee-9691-b2c999d0a4a1" />
+
+## App Readme
+[README.md](https://github.com/user-attachments/files/22993421/README.md)
