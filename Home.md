@@ -1,4 +1,4 @@
-# Flashcard App - Wiki Homepage
+# # Flashcard App - Wiki Homepage
 
 ## Project Description
 For this project, I will be creating an app that will allow the user to create a set of flashcards based on their desired study material. The app should allow the user to create multiple flashcards to create a deck. The app should be able to store the flashcard deck so that the user can view it again later. 
@@ -13,11 +13,17 @@ The app will be developed for Android devices using Android Studio. The app will
 For the front-end support of the app, the user interface should be organized. Text fields and buttons should be easy to read and clearly labeled within the app. For the back-end support of the app, the created flashcard deck should be saved and stored within the app, making the previously created deck available upon app restart.
 
 ## Functionality
-* The home menu will have a welcome message as well as buttons to: create new flashcards, view the current flashcard deck, and an option to exit the app
-* The creation screen will have two text fields to enter the term and definition, as well as buttons to save the flashcard to the deck, clear the text fields, go to the view screen, and return to the home screen.
-* The view menu should allow users to view the flashcards in the deck. When a term is selected from a drop-down menu, a text field will display the associated definition. In the view screen, three buttons should be shown to allow the user to either return to the creation screen, clear the current flashcard deck, or return to the home screen.
+* The home screen will display a welcome message and have the following layout: 
+  * Two text fields to enter the term and definition for the flashcard.
+  * A text field to enter the id of a desired flashcard in order to update the flashcard contents.
+  * Buttons to:
+    * Save the flashcard to the deck.
+    * Clear the flashcard deck of all content.
+    * View the current flashcard deck.
+    * Update the contents of a specific flashcard.
+
 
 ## Design (wireframe)
 See the wireframe diagram file.
 
-https://github.com/noahc233/Flashcard-Mobile-App/blob/17742e6f4f713ed5d4d6360a5687a70e149dcd16/App_Wirframe.png
+https://github.com/noahc233/Flashcard-Mobile-App/blob/0b52c4d5cd27a0f2abe05325cb52eae41181ecf8/App_Wirframe.png 
