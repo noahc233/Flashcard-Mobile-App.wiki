@@ -1,4 +1,7 @@
-# # Flashcard App - Wiki Homepage
+# Flashcard App - Wiki Homepage
+
+## Introduction
+The evolving nature of the technological world of computer systems has always been a fascinating topic of study, so much so that a simple change to an existing technology or the invention of a new one could have an impact on the fundamentals of how people live their lives. The ability to adapt to the continuous evolution of the technological world has proven to be challenging on both the industrial and personal levels. In the educational sector, students have used many different methods to study for the courses; one of these methods is using flashcards. Before the digitization of most aspects of education, flashcards were made using paper index cards with the term and definition of vocabulary on either side of the card. Many elements of using paper flashcards, such as their creation and storage, have now become obsolete due to the efficiency and ease of use of computer/mobile systems.
 
 ## Project Description
 For this project, I will be creating an app that will allow the user to create a set of flashcards based on their desired study material. The app should allow the user to create multiple flashcards to create a deck. The app should be able to store the flashcard deck so that the user can view it again later. 
